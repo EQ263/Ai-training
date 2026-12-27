@@ -5,7 +5,8 @@ Analytics & Data at Morgan Stanley, training toward Claude certification and for
 ## Claude Academy — Forward Deployed Engineer path
 
 ### Block 1 — Basics
-- [ ] Claude Code 101 (~60 min) — started Dec 25, 2026
+- [x] Claude 101 — completed Dec 26, 2026 (badge earned)
+- [ ] Claude Code 101 (~60 min)
 - [ ] AI Capabilities and Limitations (~60 min)
 - [ ] AI Fluency for Builders (~45 min)
 - [ ] Choosing the right Claude model (~10 min)
@@ -29,4 +30,5 @@ Analytics & Data at Morgan Stanley, training toward Claude certification and for
 - [ ] Small-business pilot with before/after proof
 
 ## Log
-- **2026-12-25** — Started Claude Code 101; set up this repo.
+- **2026-12-26** — Completed Claude 101, badge earned. Confirmed Morgan Stanley is in the Claude Partner Network (reached Pearson scheduling, no blocks).
+- **2026-12-25** — Started AI training; set up this repo.
